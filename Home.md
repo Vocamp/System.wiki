@@ -7,9 +7,15 @@ interaction of a number of parts, where the interactions between parts can be ch
 by direct, change-relating generalizations.”
 
 Behaviors are produced by/caused by mechanisms.
-Mechanisms are complex systems with interaction parts.
-Part interactions can be characterized.
+Behaviors function with input and output.
 
+Mechanisms are complex systems/structures with interaction parts.
+
+Part interactions can be characterized.
+Mechanisms can perform a function/create phenomena because of: 
+              its component parts (characteristics)
+               their organization
+               their operation/activity.
 
 2. “Mechanisms are entities and activities organized such that they are productive of
 regular changes from start or set-up to finish or terminating conditions.”
