@@ -7,6 +7,7 @@ interaction of a number of parts, where the interactions between parts can be ch
 by direct, change-relating generalizations.”
 
 Behaviors are produced by/caused by mechanisms.
+
 Behaviors function with input and output.
 
 Mechanisms are complex systems/structures with interaction parts.
@@ -21,13 +22,20 @@ Mechanisms can perform a function/create phenomena because of:
 regular changes from start or set-up to finish or terminating conditions.”
 
 Mechanisms are both entities and activities.
+
 Mechanisms are organized/structured.
+
 Mechanisms  produce change.
-Change has a start and an end (states).
-Starts and ends have conditions.
+
+Change has a start and an end (states) or they have cycles.
+
+Starts and end states have conditions.
+
 End states have terminating conditions.
 
+States may be controlled as part of the mechanism operation.
 
+Mechanism function may be viewed as a whole.
 Relevant papers include: 
  Mechanisms in biomedical ontology Johannes Röhl
 From Ontologies in Biomedicine and Life Sciences (OBML 2011)
